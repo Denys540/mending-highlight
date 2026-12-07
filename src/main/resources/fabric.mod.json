@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "mendinghighlight",
+  "version": "${version}",
+  "name": "Mending Highlight",
+  "description": "Highlights netherite armor with Mending, Unbreaking and Protection V in green.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.mendinghighlight.MendingHighlightClient"]
+  },
+  "mixins": [
+    { "config": "mendinghighlight.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
